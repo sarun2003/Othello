@@ -1,0 +1,9 @@
+External resources used for the project:
+
+- https://stackoverflow.com/questions/55802831/pythonic-way-of-indexing-2d-array-with-list-of-coordinates 
+    this is the website I used to get more about 2D list handling in Python and coordinate indexing.
+- To add Mini-Max algorithm I took help of this: https://www.datacamp.com/tutorial/minimax-algorithm-for-ai-in-python
+- Used ChatGPT for:
+1. Getting Mini-Max to stop at the right depth without infinite recursion. 
+2. Mini-Max recursion and Alpha-Beta pruning to work together correctly since it was crashing a lot.
+3. Used Chat to get myself comfortable with rows and columns as I was having issue designing it for the board.

@@ -1,0 +1,893 @@
+sarun@Mac Assignment 3 % python3 main.py
+
+Select mode:
+1 → Human vs Human
+2 → Human vs AI
+Enter 1 or 2: 2
+Computer plays as (B/W): b
+Computer will play as B with depth 3.
+
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . . . . . .
+3| . . . . . . . .
+4| . . . W B . . .
+5| . . . B W . . .
+6| . . . . . . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move D3 resulted in final score: 75
+AI examined 56 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . . . . . .
+3| . . . B . . . .
+4| . . . B B . . .
+5| . . . B W . . .
+6| . . . . . . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+W's turn. Legal moves: ['3c', '3e', '5c']
+Enter move (e.g., 3d) or 'zz' for developer options: 5c
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . . . . . .
+3| . . . B . . . .
+4| . . . B B . . .
+5| . . W W W . . .
+6| . . . . . . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move E6 resulted in final score: 55
+AI examined 122 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . . . . . .
+3| . . . B . . . .
+4| . . . B B . . .
+5| . . W W B . . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+W's turn. Legal moves: ['2d', '3e', '3f', '5f', '7f']
+Enter move (e.g., 3d) or 'zz' for developer options: 2d 
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . W . . . .
+3| . . . W . . . .
+4| . . . W B . . .
+5| . . W W B . . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move C3 resulted in final score: 60
+AI examined 185 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . W . . . .
+3| . . B W . . . .
+4| . . . B B . . .
+5| . . W W B . . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+W's turn. Legal moves: ['3b', '3e', '3f', '4b', '5f', '7f']
+Enter move (e.g., 3d) or 'zz' for developer options: 5f
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . W . . . .
+3| . . B W . . . .
+4| . . . B W . . .
+5| . . W W W W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move E3 resulted in final score: 120
+AI examined 651 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . . W . . . .
+3| . . B B B . . .
+4| . . . B B . . .
+5| . . W W B W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+W's turn. Legal moves: ['2c', '2f', '3f', '4b', '4f', '7d', '7f']
+Enter move (e.g., 3d) or 'zz' for developer options: 2c
+   a b c d e f g h
+  ---------------
+1| . . . . . . . .
+2| . . W W . . . .
+3| . . B W B . . .
+4| . . . B W . . .
+5| . . W W B W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move D1 resulted in final score: 95
+AI examined 982 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B . . . .
+2| . . W B . . . .
+3| . . B B B . . .
+4| . . . B W . . .
+5| . . W W B W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+W's turn. Legal moves: ['2e', '2f', '4c', '7d', '7e', '7f']
+Enter move (e.g., 3d) or 'zz' for developer options: 2e
+   a b c d e f g h
+  ---------------
+1| . . . B . . . .
+2| . . W W W . . .
+3| . . B B W . . .
+4| . . . B W . . .
+5| . . W W B W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move E1 resulted in final score: 150
+AI examined 1409 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B . . .
+3| . . B B B . . .
+4| . . . B B . . .
+5| . . W W B W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+W's turn. Legal moves: ['2f', '3f', '4c', '7d', '7f']
+Enter move (e.g., 3d) or 'zz' for developer options: 2f
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W W W . .
+3| . . B B W . . .
+4| . . . W B . . .
+5| . . W W B W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move C4 resulted in final score: 200
+AI examined 1524 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W W W . .
+3| . . B B W . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . . B . . .
+7| . . . . . . . .
+8| . . . . . . . .
+
+W's turn. Legal moves: ['3b', '4b', '5b', '6d', '7d', '7e']
+Enter move (e.g., 3d) or 'zz' for developer options: 7e
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W W W . .
+3| . . B B W . . .
+4| . . B B W . . .
+5| . . W B W W . .
+6| . . . . W . . .
+7| . . . . W . . .
+8| . . . . . . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move E8 resulted in final score: 255
+AI examined 1637 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . . B . . .
+7| . . . . B . . .
+8| . . . . B . . .
+
+W's turn. Legal moves: ['4b', '4f', '6d', '7d']
+Enter move (e.g., 3d) or 'zz' for developer options: 7d
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . . W . . .
+7| . . . W B . . .
+8| . . . . B . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move F7 resulted in final score: 265
+AI examined 1254 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . . B . . .
+7| . . . W B B . .
+8| . . . . B . . .
+
+W's turn. Legal moves: ['4b', '4f', '6d', '7g']
+Enter move (e.g., 3d) or 'zz' for developer options: 7g
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . . B . . .
+7| . . . W W W W .
+8| . . . . B . . .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move G8 resulted in final score: 310
+AI examined 1264 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . . B . . .
+7| . . . W W B W .
+8| . . . . B . B .
+
+W's turn. Legal moves: ['4b', '4f', '6d']
+Enter move (e.g., 3d) or 'zz' for developer options: 6d
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W W B W . .
+3| . . B W B . . .
+4| . . B W B . . .
+5| . . W W B W . .
+6| . . . W B . . .
+7| . . . W W B W .
+8| . . . . B . B .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move D8 resulted in final score: 385
+AI examined 2539 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . B B . . .
+7| . . . B W B W .
+8| . . . B B . B .
+
+W's turn. Legal moves: ['7c', '8c']
+Enter move (e.g., 3d) or 'zz' for developer options: 8c
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . B W . . .
+7| . . . W W B W .
+8| . . W B B . B .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move C7 resulted in final score: 330
+AI examined 1393 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . B W . . .
+7| . . B B B B W .
+8| . . W B B . B .
+
+W's turn. Legal moves: ['3b', '6c', '7b', '8f']
+Enter move (e.g., 3d) or 'zz' for developer options: 8f
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . W W . . .
+7| . . B B W B W .
+8| . . W W W W B .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move B8 resulted in final score: 330
+AI examined 2082 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . W W . . .
+7| . . B B W B W .
+8| . B B B B B B .
+
+W's turn. Legal moves: ['3b', '4f', '7b']
+Enter move (e.g., 3d) or 'zz' for developer options: 7b
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . W W . . .
+7| . W W W W B W .
+8| . B B B B B B .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move A7 resulted in final score: 365
+AI examined 1440 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B . . .
+5| . . W B B W . .
+6| . . . W W . . .
+7| B B B B B B W .
+8| . B B B B B B .
+
+W's turn. Legal moves: ['3b', '4f']
+Enter move (e.g., 3d) or 'zz' for developer options: 4f
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B W . .
+3| . . B B B . . .
+4| . . B B B W . .
+5| . . W B W W . .
+6| . . . W W . . .
+7| B B B B B B W .
+8| . B B B B B B .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move G3 resulted in final score: 325
+AI examined 1451 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . W B B W . .
+6| . . . B W . . .
+7| B B B B B B W .
+8| . B B B B B B .
+
+W's turn. Legal moves: ['1g', '2g', '3b', '3f', '6c']
+Enter move (e.g., 3d) or 'zz' for developer options: 6c
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . W B B W . .
+6| . . W W W . . .
+7| B B B B B B W .
+8| . B B B B B B .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move B6 resulted in final score: 295
+AI examined 1099 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . B B B W . .
+6| . B W W W . . .
+7| B B B B B B W .
+8| . B B B B B B .
+
+W's turn. Legal moves: ['2g', '2h', '3b', '3f', '4b', '5b', '6a', '8a']
+Enter move (e.g., 3d) or 'zz' for developer options: 8a
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . B B B W . .
+6| . B W W W . . .
+7| B W B B B B W .
+8| W B B B B B B .
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move A6 resulted in final score: 80
+AI examined 1063 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . B B B W . .
+6| B B W W W . . .
+7| B B B B B B W .
+8| W B B B B B B .
+
+W's turn. Legal moves: ['2g', '2h', '3b', '3f', '4b', '5a', '5b', '8h']
+Enter move (e.g., 3d) or 'zz' for developer options: 8h
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . B B B W . .
+6| B B W W W . . .
+7| B B B B B B W .
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move H7 resulted in final score: -5
+AI examined 821 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . B B B W . .
+6| B B W W W . . .
+7| B B B B B B B B
+8| W W W W W W W W
+
+W's turn. Legal moves: ['2g', '2h', '3b', '3f', '4b', '5a', '5b', '6f', '6g', '6h']
+Enter move (e.g., 3d) or 'zz' for developer options: 6h
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . B B B W . .
+6| B B W W W . . W
+7| B B B B B B W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move F6 resulted in final score: -60
+AI examined 629 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B B B . B .
+4| . . B B B B . .
+5| . . B B B B . .
+6| B B B B B B . W
+7| B B B B B B W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['2b', '2g', '2h', '3b', '3f', '4b', '4g', '5a', '5b', '5g', '6g']
+Enter move (e.g., 3d) or 'zz' for developer options: 6g
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B .
+4| . . B B W B . .
+5| . . B B B W . .
+6| B B B B B B W W
+7| B B B B B W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move G4 resulted in final score: -75
+AI examined 410 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B .
+4| . . B B W B B .
+5| . . B B B B . .
+6| B B B B B B W W
+7| B B B B B W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1f', '2b', '2g', '2h', '3b', '3f', '3h', '4b', '4h', '5a', '5b', '5g']
+Enter move (e.g., 3d) or 'zz' for developer options: 5g
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B .
+4| . . B B W B B .
+5| . . B B B B W .
+6| B B B B B W W W
+7| B B B B W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move H5 resulted in final score: -110
+AI examined 342 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B .
+4| . . B B W B B .
+5| . . B B B B B B
+6| B B B B B W W W
+7| B B B B W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1c', '1f', '2b', '2g', '2h', '3b', '3f', '3h', '4b', '4h', '5a', '5b']
+Enter move (e.g., 3d) or 'zz' for developer options: 3h
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B W
+4| . . B B W B W .
+5| . . B B B W B B
+6| B B B B W W W W
+7| B B B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move H4 resulted in final score: -125
+AI examined 263 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B W
+4| . . B B W B B B
+5| . . B B B W B B
+6| B B B B W W W W
+7| B B B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1c', '1f', '2b', '2g', '2h', '3b', '3f', '4b', '5a', '5b']
+Enter move (e.g., 3d) or 'zz' for developer options: 5b
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B W
+4| . . W B W B B B
+5| . W W W W W B B
+6| B W W B W W W W
+7| B W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move A5 resulted in final score: -125
+AI examined 321 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B W
+4| . . W B W B B B
+5| B B B B B B B B
+6| B B W B W W W W
+7| B W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1c', '1f', '2b', '2g', '2h', '3b', '3f', '4a', '4b']
+Enter move (e.g., 3d) or 'zz' for developer options: 4b
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B . B W
+4| . W W B W B B B
+5| B W W B B B B B
+6| B W W W W W W W
+7| B W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move F3 resulted in final score: -185
+AI examined 330 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B B B W
+4| . W W B B B B B
+5| B W W B B B B B
+6| B W W W W W W W
+7| B W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1c', '1f', '1g', '2b', '2g', '2h', '3b', '4a']
+Enter move (e.g., 3d) or 'zz' for developer options: 4a
+   a b c d e f g h
+  ---------------
+1| . . . B B . . .
+2| . . W B B B . .
+3| . . B W B B B W
+4| W W W B B B B B
+5| W W W B B B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move B1 resulted in final score: -270
+AI examined 127 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . B . B B . . .
+2| . . B B B B . .
+3| . . B B B B B W
+4| W W W B B B B B
+5| W W W B B B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1c', '1f', '1g', '2b', '2g', '2h', '3b']
+Enter move (e.g., 3d) or 'zz' for developer options: 3b
+   a b c d e f g h
+  ---------------
+1| . B . B B . . .
+2| . . B B B B . .
+3| . W W W W W W W
+4| W W W B B B B B
+5| W W W B B B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move A2 resulted in final score: -210
+AI examined 80 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . B . B B . . .
+2| B . B B B B . .
+3| . B W W W W W W
+4| W W B B B B B B
+5| W W W B B B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1c', '1f', '1g', '2b', '3a']
+Enter move (e.g., 3d) or 'zz' for developer options: 3a
+   a b c d e f g h
+  ---------------
+1| . B . B B . . .
+2| B . B B B B . .
+3| W W W W W W W W
+4| W W B B B B B B
+5| W W W B B B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move G2 resulted in final score: -270
+AI examined 43 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . B . B B . . .
+2| B . B B B B B .
+3| W W W W W B B W
+4| W W B B B B B B
+5| W W W B B B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1a', '1c', '1f', '1g', '1h', '2h']
+Enter move (e.g., 3d) or 'zz' for developer options: 2h
+   a b c d e f g h
+  ---------------
+1| . B . B B . . .
+2| B . B B B B B W
+3| W W W W W B W W
+4| W W B B B W B B
+5| W W W B W B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move H1 resulted in final score: -225
+AI examined 14 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . B . B B . . B
+2| B . B B B B B B
+3| W W W W W B W B
+4| W W B B B W B B
+5| W W W B W B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1a', '1c', '1f', '1g']
+Enter move (e.g., 3d) or 'zz' for developer options: 1g
+   a b c d e f g h
+  ---------------
+1| . B . B B . W B
+2| B . B B B W W B
+3| W W W W W B W B
+4| W W B B B W B B
+5| W W W B W B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move F1 resulted in final score: -175
+AI examined 6 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . B . B B B B B
+2| B . B B B B B B
+3| W W W W W B W B
+4| W W B B B W B B
+5| W W W B W B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1a', '1c']
+Enter move (e.g., 3d) or 'zz' for developer options: 1c
+   a b c d e f g h
+  ---------------
+1| . B W B B B B B
+2| B . W W B B B B
+3| W W W W W B W B
+4| W W B B B W B B
+5| W W W B W B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+AI (B) is thinking... (Depth: 3)
+
+AI's move B2 resulted in final score: -250
+AI examined 1 states.
+============================================================
+   a b c d e f g h
+  ---------------
+1| . B W B B B B B
+2| B B B B B B B B
+3| W W B W W B W B
+4| W W B B B W B B
+5| W W W B W B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+W's turn. Legal moves: ['1a']
+Enter move (e.g., 3d) or 'zz' for developer options: 1a
+   a b c d e f g h
+  ---------------
+1| W W W B B B B B
+2| W W B B B B B B
+3| W W W W W B W B
+4| W W B W B W B B
+5| W W W B W B B B
+6| W W W W W W W W
+7| W W B W W W W W
+8| W W W W W W W W
+
+Game Over! BLACK: 22, WHITE: 42
+WHITE wins!
+sarun@Mac Assignment 3 % 
